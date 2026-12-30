@@ -1,0 +1,28 @@
+{
+  "formats": {
+    "model.stalker": {
+      "texture_size": [32, 32],
+      "textures": {
+        "0": "stalker:entity/stalker",
+        "particle": "stalker:entity/stalker"
+      },
+      "elements": [
+        { "from": [3, 0, 3], "to": [13, 12, 13], "faces": {
+          "north": {"uv": [2, 6, 12, 12], "texture": "#0"},
+          "south": {"uv": [12, 6, 2, 12], "texture": "#0"},
+          "west":  {"uv": [2, 6, 12, 12], "texture": "#0"},
+          "east":  {"uv": [12, 6, 2, 12], "texture": "#0"},
+          "up":    {"uv": [2, 2, 12, 12], "texture": "#0"},
+          "down":  {"uv": [2, 12, 12, 2], "texture": "#0"}
+        }},
+        { "from": [5, 12, 5], "to": [11, 22, 11], "faces": {
+          "north": {"uv": [2, 0, 8, 6], "texture": "#0"},
+          "south": {"uv": [8, 0, 2, 6], "texture": "#0"},
+          "west":  {"uv": [2, 0, 8, 6], "texture": "#0"},
+          "east":  {"uv": [8, 0, 2, 6], "texture": "#0"},
+          "up":    {"uv": [2, 0, 8, 6], "texture": "#0"}
+        }}
+      ]
+    }
+  }
+}

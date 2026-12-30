@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "stalker",
+  "version": "1.0.0",
+  "name": "The Stalker",
+  "description": "A horror mod: after a few in-game days a stalker entity starts watching you, whispers through chat, vanishes when approached and glitch-splashes DIE on your screen.",
+  "authors": ["EnderDevelopment"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.enderdevelopment.stalker.StalkerMod"],
+    "client": ["com.enderdevelopment.stalker.client.StalkerClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11"
+  }
+}
